@@ -1,0 +1,99 @@
+:root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --accent: #1d5b79;
+    --accent-dark: #154559;
+    --muted: #5f6b7a;
+    --border: #dde3ea;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: linear-gradient(160deg, var(--bg) 0%, #e9eef5 100%);
+    color: #1b2430;
+}
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(27, 36, 48, 0.08);
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 24px;
+}
+
+.field {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.field span {
+    display: block;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+button,
+.button {
+    display: inline-block;
+    width: 100%;
+    padding: 11px 12px;
+    background: var(--accent);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+button:hover,
+.button:hover {
+    background: var(--accent-dark);
+}
+
+.notice {
+    background: #e8f2ff;
+    border: 1px solid #c8dcff;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    color: #1a3766;
+    font-size: 14px;
+}
+
+.hint {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.dashboard p {
+    margin: 6px 0;
+}
